@@ -1,10 +1,10 @@
 /**
- * Rename this project from "expo-uniwind-starter" to your own name.
+ * Rename this project from "coachAI" to your own name.
  *
  * Usage:
- *   pnpm run rename                          # interactive
- *   pnpm run rename my-app                   # with name
- *   pnpm run rename my-app com.mycompany     # with name + bundle prefix
+ *   bun run rename                          # interactive
+ *   bun run rename my-app                   # with name
+ *   bun run rename my-app com.mycompany     # with name + bundle prefix
  */
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -12,9 +12,9 @@ import { resolve } from "node:path";
 import { createInterface } from "node:readline";
 
 const ROOT = resolve(import.meta.dirname, "..");
-const OLD_NAME = "expo-uniwind-starter";
-const OLD_BUNDLE = "com.arishi.expouniwindstarter";
-const OLD_SCHEME = "expouniwindstarter";
+const OLD_NAME = "coachAI";
+const OLD_BUNDLE = "com.arishi.coachai";
+const OLD_SCHEME = "coachai";
 
 // ── Types ────────────────────────────────────────────────────────────
 
@@ -115,7 +115,7 @@ async function main(): Promise<void> {
 
   console.log("\nDone! You may also want to:");
   console.log("  • Update the app icon and splash screen images in assets/");
-  console.log("  • Run `pnpm start` to verify everything works");
+  console.log("  • Run `bun start` to verify everything works");
 }
 
 main();

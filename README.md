@@ -1,11 +1,11 @@
-# Expo Uniwind Starter
+# coachAI
 
 **Ship cross-platform apps with Tailwind CSS v4 styling, ready-made components, and zero config pain.**
 
 [![Expo SDK](https://img.shields.io/badge/Expo_SDK-55-blue?logo=expo)](https://expo.dev)
 [![Platforms](https://img.shields.io/badge/Platforms-iOS_%7C_Android_%7C_Web-lightgrey?logo=react)](https://reactnative.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-blue?logo=typescript)](https://www.typescriptlang.org/)
-[![Uses pnpm](https://img.shields.io/badge/pnpm-10.x-orange?logo=pnpm)](https://pnpm.io/)
+[![Uses bun](https://img.shields.io/badge/bun-1.x-orange?logo=bun)](https://bun.sh/)
 
 <p align="left">
   <img src="assets/readme/ios-home.png" alt="iOS" height="500" />
@@ -28,7 +28,7 @@
 ## Prerequisites
 
 - Node.js version pinned in `.node-version`
-- pnpm pinned by `packageManager` in `package.json`
+- bun pinned by `packageManager` in `package.json`
 - Xcode (for iOS simulator) and/or Android Studio (for Android emulator)
 
 ## Quick start
@@ -36,30 +36,30 @@
 **1. Clone the template:**
 
 ```bash
-npx degit AdiRishi/expo-uniwind-starter acme-mobile
+npx degit AdiRishi/coachAI acme-mobile
 cd acme-mobile
-pnpm install
+bun install
 ```
 
 **2. Rename the project** — updates package.json, app.json, and bundle identifiers:
 
 ```bash
-pnpm run rename acme-mobile com.mycompany
+bun run rename acme-mobile com.mycompany
 ```
 
 **3. Start the API server:**
 
 ```bash
-pnpm run server:dev   # Nitro dev server on localhost:3000
+bun run server:dev   # Nitro dev server on localhost:3000
 ```
 
 **4. Build and run** (in a separate terminal):
 
 ```bash
-pnpm expo prebuild
-pnpm ios              # iOS simulator
-pnpm android          # Android emulator
-pnpm web              # Web browser
+bun expo prebuild
+bun ios              # iOS simulator
+bun android          # Android emulator
+bun web              # Web browser
 ```
 
 ## Tech stack

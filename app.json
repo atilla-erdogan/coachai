@@ -1,15 +1,15 @@
 {
   "expo": {
-    "name": "expo-uniwind-starter",
-    "slug": "expo-uniwind-starter",
+    "name": "coachAI",
+    "slug": "coachai",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "expouniwindstarter",
+    "scheme": "coachai",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.arishi.expouniwindstarter"
+      "bundleIdentifier": "com.arishi.coachai"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +19,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.arishi.expouniwindstarter"
+      "package": "com.arishi.coachai"
     },
     "web": {
       "output": "single",
